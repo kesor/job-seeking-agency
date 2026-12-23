@@ -1,0 +1,3160 @@
+{
+ "asof": "2026-12-23",
+ "applications": [
+  {
+   "kind": "Director and CTO",
+   "channel": null,
+   "applied": "2026-11-24",
+   "state": "rejected",
+   "rejected": "2026-11-26"
+  },
+  {
+   "kind": "Architect",
+   "channel": null,
+   "applied": "2026-11-24",
+   "state": "rejected",
+   "rejected": "2026-11-25"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-11-24",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": null,
+   "applied": "2026-11-24",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": null,
+   "applied": "2026-11-24",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-11-24",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-11-24",
+   "state": "rejected",
+   "rejected": "2026-11-25"
+  },
+  {
+   "kind": "Architect",
+   "channel": null,
+   "applied": "2026-11-24",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-11-26",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-11-26",
+   "state": "rejected",
+   "rejected": "2026-12-03"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": null,
+   "applied": "2026-11-26",
+   "state": "open",
+   "reply": "call",
+   "first": "2026-12-14",
+   "held": [
+    "2026-12-16"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "Architect",
+   "channel": null,
+   "applied": "2026-11-26",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": null,
+   "applied": "2026-11-26",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": null,
+   "applied": "2026-11-26",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "Platform",
+   "channel": null,
+   "applied": "2026-12-05",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-12-06",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": null,
+   "applied": "2026-12-06",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": null,
+   "applied": "2026-12-06",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-12-06",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": null,
+   "applied": "2026-12-06",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": null,
+   "applied": "2026-12-06",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-12-06",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-12-06",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": null,
+   "applied": "2026-12-06",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-08"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": null,
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": null,
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-08"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "open",
+   "reply": "call",
+   "first": "2026-12-17",
+   "held": [
+    "2026-12-22"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-22",
+   "reply": "call",
+   "first": "2026-12-08",
+   "held": [
+    "2026-12-09",
+    "2026-12-17"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "Architect",
+   "channel": null,
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-08"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-08"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-12-07",
+   "state": "open",
+   "reply": "call",
+   "first": "2026-12-09",
+   "held": [
+    "2026-12-13"
+   ],
+   "booked": [
+    "2026-12-23"
+   ]
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": null,
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-07",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-12"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-08"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-20",
+   "reply": "no",
+   "first": "2026-12-20",
+   "held": [],
+   "booked": []
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-11"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-22",
+   "reply": "call",
+   "first": "2026-12-17",
+   "held": [
+    "2026-12-22"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-22",
+   "reply": "call",
+   "first": "2026-12-20",
+   "held": [
+    "2026-12-22"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-17",
+   "reply": "call",
+   "first": "2026-12-13",
+   "held": [
+    "2026-12-16"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-20",
+   "reply": "call",
+   "first": "2026-12-14",
+   "held": [
+    "2026-12-16"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-10"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-19"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-09"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-08",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-12"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "open",
+   "reply": "call",
+   "first": "2026-12-16",
+   "held": [
+    "2026-12-21"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-21"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-21"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-13"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "open",
+   "reply": "call",
+   "first": "2026-12-20",
+   "held": [
+    "2026-12-20"
+   ],
+   "booked": [
+    "2026-12-23",
+    "2026-12-28"
+   ]
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-16",
+   "reply": "call",
+   "first": "2026-12-14",
+   "held": [
+    "2026-12-14"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-21"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-21"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-11",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "Director and CTO",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-21"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-14"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "open",
+   "reply": "email",
+   "first": "2026-12-20",
+   "held": [],
+   "booked": []
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-15"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-21"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "rejected",
+   "rejected": "2026-12-16"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-13",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-21"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-21"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-21",
+   "reply": "email",
+   "first": "2026-12-20",
+   "held": [],
+   "booked": []
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "open",
+   "reply": "call",
+   "first": "2026-12-17",
+   "held": [
+    "2026-12-20"
+   ],
+   "booked": [
+    "2026-12-23"
+   ]
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-16",
+   "state": "rejected",
+   "rejected": "2026-12-17"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "open",
+   "reply": "call",
+   "first": "2026-12-20",
+   "held": [
+    "2026-12-21"
+   ],
+   "booked": []
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "easy apply",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "easy apply",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "easy apply",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "rejected",
+   "rejected": "2026-12-22"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "rejected",
+   "rejected": "2026-12-21"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "rejected",
+   "rejected": "2026-12-20"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "easy apply",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-18",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "Principal and staff",
+   "channel": "easy apply",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "DevOps and team lead",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "Architect",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "Platform",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "Customer-facing",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  },
+  {
+   "kind": "AI engineering",
+   "channel": "company site",
+   "applied": "2026-12-23",
+   "state": "waiting"
+  }
+ ],
+ "platforms": [
+  [
+   "LinkedIn Easy Apply",
+   125
+  ],
+  [
+   "Comeet",
+   115
+  ],
+  [
+   "Other company sites",
+   66
+  ],
+  [
+   "Greenhouse",
+   39
+  ],
+  [
+   "Workday",
+   33
+  ],
+  [
+   "Ashby",
+   32
+  ],
+  [
+   "Not recorded",
+   16
+  ],
+  [
+   "Lever",
+   8
+  ]
+ ],
+ "search": [
+  {
+   "day": "2026-11-24",
+   "read": 2,
+   "applied": 2
+  },
+  {
+   "day": "2026-12-05",
+   "read": 269,
+   "applied": 84
+  },
+  {
+   "day": "2026-12-06",
+   "read": 34,
+   "applied": 15
+  },
+  {
+   "day": "2026-12-07",
+   "read": 113,
+   "applied": 91
+  },
+  {
+   "day": "2026-12-08",
+   "read": 95,
+   "applied": 88
+  },
+  {
+   "day": "2026-12-11",
+   "read": 59,
+   "applied": 49
+  },
+  {
+   "day": "2026-12-13",
+   "read": 30,
+   "applied": 25
+  },
+  {
+   "day": "2026-12-16",
+   "read": 31,
+   "applied": 24
+  },
+  {
+   "day": "2026-12-18",
+   "read": 53,
+   "applied": 35
+  },
+  {
+   "day": "2026-12-22",
+   "read": 29,
+   "applied": 18
+  }
+ ],
+ "stops": {
+  "why": [
+   [
+    "A question I had not answered",
+    90
+   ],
+   [
+    "A captcha",
+    28
+   ],
+   [
+    "The site or a permission",
+    25
+   ],
+   [
+    "LinkedIn's daily limit",
+    21
+   ]
+  ],
+  "stops": 164,
+  "jobs": 127,
+  "later_sent": 79,
+  "never_sent": 48,
+  "submitted_by_agents": 400,
+  "tried": 481
+ },
+ "words": {
+  "postings": 269,
+  "terms": [
+   {
+    "term": "AI agents",
+    "asked": 143,
+    "now": true
+   },
+   {
+    "term": "Distributed systems",
+    "asked": 122,
+    "now": false
+   },
+   {
+    "term": "Observability",
+    "asked": 86,
+    "now": true
+   },
+   {
+    "term": "CI/CD",
+    "asked": 78,
+    "now": true
+   },
+   {
+    "term": "SRE",
+    "asked": 56,
+    "now": false
+   }
+  ]
+ },
+ "versions": [
+  {
+   "name": "ai",
+   "label": "AI engineering",
+   "role": "Principal Engineer, AI coding agents and agent platforms",
+   "skills": "AI & agents",
+   "projects": [
+    "AI support agent",
+    "Support Triage",
+    "PR Flow",
+    "GitHub Intelligence",
+    "Multi-cloud billing ingestion",
+    "Realtime anomaly detection"
+   ]
+  },
+  {
+   "name": "fde",
+   "label": "Forward deployed and solutions",
+   "role": "Forward Deployed Engineer, AI agents, integration and cloud",
+   "skills": "AI & agents",
+   "projects": [
+    "AI support agent",
+    "Support Triage",
+    "PR Flow",
+    "Multi-cloud billing ingestion",
+    "GitHub Intelligence",
+    "Realtime anomaly detection"
+   ]
+  },
+  {
+   "name": "platform",
+   "label": "Platform",
+   "role": "Head of Platform, platform engineering, cloud and AI delivery",
+   "skills": "Infrastructure",
+   "projects": [
+    "PR Flow",
+    "Realtime anomaly detection",
+    "Multi-cloud billing ingestion",
+    "GitHub Intelligence",
+    "AI support agent",
+    "Support Triage"
+   ]
+  },
+  {
+   "name": "devops-lead",
+   "label": "DevOps lead",
+   "role": "DevOps Lead, cloud infrastructure, Kubernetes and automation",
+   "skills": "Infrastructure",
+   "projects": [
+    "Realtime anomaly detection",
+    "Multi-cloud billing ingestion",
+    "PR Flow",
+    "GitHub Intelligence",
+    "AI support agent",
+    "Support Triage"
+   ]
+  },
+  {
+   "name": "principal",
+   "label": "Principal and staff",
+   "role": "Principal Engineer, AI-augmented engineering and cloud architecture",
+   "skills": "Languages",
+   "projects": [
+    "PR Flow",
+    "GitHub Intelligence",
+    "Multi-cloud billing ingestion",
+    "Realtime anomaly detection",
+    "AI support agent",
+    "Support Triage"
+   ]
+  },
+  {
+   "name": "architect",
+   "label": "Architect",
+   "role": "Principal Architect, cloud architecture, identity and platform",
+   "skills": "Infrastructure",
+   "projects": [
+    "Realtime anomaly detection",
+    "Multi-cloud billing ingestion",
+    "PR Flow",
+    "GitHub Intelligence",
+    "AI support agent",
+    "Support Triage"
+   ]
+  },
+  {
+   "name": "director",
+   "label": "Engineering director",
+   "role": "Director of Engineering, AI-augmented delivery and platform",
+   "skills": "AI & agents",
+   "projects": [
+    "Support Triage",
+    "PR Flow",
+    "GitHub Intelligence",
+    "Multi-cloud billing ingestion",
+    "Realtime anomaly detection",
+    "AI support agent"
+   ]
+  },
+  {
+   "name": "hardware",
+   "label": "Firmware and embedded",
+   "role": "DevOps and automation lead, firmware CI, Linux and cloud",
+   "skills": "Languages",
+   "projects": [
+    "Realtime anomaly detection",
+    "Multi-cloud billing ingestion",
+    "PR Flow",
+    "GitHub Intelligence",
+    "AI support agent",
+    "Support Triage"
+   ]
+  },
+  {
+   "name": "cto",
+   "label": "CTO",
+   "role": "CTO, engineering leadership, platform and AI delivery",
+   "skills": "AI & agents",
+   "projects": [
+    "GitHub Intelligence",
+    "Support Triage",
+    "PR Flow",
+    "Multi-cloud billing ingestion",
+    "Realtime anomaly detection",
+    "AI support agent"
+   ]
+  },
+  {
+   "name": "finops",
+   "label": "Cloud cost",
+   "role": "Principal Engineer, cloud cost, FinOps and platform architecture",
+   "skills": "Data",
+   "projects": [
+    "Multi-cloud billing ingestion",
+    "GitHub Intelligence",
+    "Realtime anomaly detection",
+    "PR Flow",
+    "AI support agent",
+    "Support Triage"
+   ]
+  }
+ ],
+ "platform_notes": 24
+}
