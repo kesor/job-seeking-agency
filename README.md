@@ -31,7 +31,6 @@ The conversation rate was 3.0%. Published figures put cold technical application
 
 ## What worked
 
-- **A person on the other side.** All 13 conversations came from a human reply. Cold applications were a lottery.
 - **Company sites slightly more than Easy Apply.** 2.8% conversations through company sites against 2.4% through LinkedIn Easy Apply. Small numbers, so I read it as a hint.
 - **Principal and staff roles.** 3 conversations from 21 applications, against none from 83 architect and director applications.
 - **A written playbook.** 24 sets of notes for the 24 career sites I met, with selectors, traps and success text, meant the next agent spent less time on the same form.

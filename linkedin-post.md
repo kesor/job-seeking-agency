@@ -5,7 +5,7 @@ In 30 days it read 715 postings and sent 434 tailored applications. 168 came bac
 That is 3.0%. Published figures put cold technical applications at 3.2% to 3.6% for an interview, and referred candidates at about 40%. The agents made the cold part cheap. They did not make anyone answer.
 
 What worked:
-- A person on the other side. All 13 conversations came from a human reply.
+- Company sites beat Easy Apply slightly: 2.8% conversations against 2.4%.
 - Principal and staff roles: 3 conversations from 21 applications. Architect and director roles: none from 83.
 - A written playbook with a stop rule. Agents stopped 164 times instead of guessing, and 79 of those jobs went out later once I had answered.
 - One shared clock: 20 seconds between LinkedIn page loads, and a five-minute pause after a 429.
